@@ -1,20 +1,23 @@
 接口方法1：
 请求：
-```http://host/set?key=<key>&value=<value>
+```html
+http://host/set?key=<key>&value=<value>
 (body为空)
 ```
 期望返回(body)：
-```
+```html
+
 OK
 ```
 
 接口方法2：
 请求：
-```http://host/get?key=<key>
+```html
+http://host/get?key=<key>
 (body为空)
 ```
 期望返回(body)
-```
+```html
 value=<value>
 ```
 
