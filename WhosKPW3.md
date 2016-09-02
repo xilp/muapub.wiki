@@ -35,3 +35,28 @@ value=<value>
 5. 读写比例1:1
 5. 期限：由LiuCong裁定
 
+# 样例(python不允许重启版)
+```python
+from wsgiref.simple_server import make_server
+from urllib2 import urlparse
+
+data = {}
+
+def serve(env, start_response):
+	path = env['PATH_INFO']
+	args = urlparse.parse_qs(env['QUERY_STRING'])
+	key = args['key'][0]
+
+	start_response('200 OK', [('Content-type', 'text/plain')])
+
+	if path == '/get':
+		return data[key]
+	if path == '/set':
+		value = args['value'][0]
+		data[key] = value
+		return ['ok']
+	return ['unknown error']
+
+make_server('', 8000, serve).serve_forever()
+```
+
