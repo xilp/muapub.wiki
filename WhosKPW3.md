@@ -37,6 +37,8 @@ value=<value>
 
 # 样例(python不允许重启版)
 ```python
+# kpw3.py
+
 from wsgiref.simple_server import make_server
 from urllib2 import urlparse
 
@@ -60,3 +62,11 @@ def serve(env, start_response):
 make_server('', 8000, serve).serve_forever()
 ```
 
+```bash
+# 运行
+python kpw3.py
+# 写测试
+curl 'localhost:8000/set?key=abc&value=444'
+# 读测试
+curl 'localhost:8000/get?key=abc'
+```
