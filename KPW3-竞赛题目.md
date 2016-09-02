@@ -10,6 +10,7 @@ http://host/set?key=<key>&value=<value>
 OK
 ```
 
+
 接口方法2：
 请求：
 ```html
@@ -21,4 +22,5 @@ http://host/get?key=<key>
 value=<value>
 ```
 
-<key>和<value>为无空格的字符串
+
+其中key和value为无空格的字符串
