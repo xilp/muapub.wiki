@@ -1,11 +1,12 @@
 # 当前排行
 1. 不允许服务重启的TPS排行
       * 刘聪 650 Python
+      * 刘聪 0 Node.js
       * 邵真语 8500 Go
       * 高鹏 10200 Go
       * 阿健 468 Node.js
       * 大坤哥 6200 Go
-      * 曹司机 0
+      * 曹司机 0 PHP
 
 2. 允许服务重启的TPS排行
       * 邵真语 4000 Go+Redis
@@ -54,7 +55,7 @@ value=<value>
 
 # 样例(python不允许重启版)
 ```python
-# kpw3.py
+# run: python kpw3.py
 
 from wsgiref.simple_server import make_server
 from urllib2 import urlparse
@@ -79,9 +80,30 @@ def serve(env, start_response):
 make_server('', 8000, serve).serve_forever()
 ```
 
+```js
+# run: node kpw3.js
+var http = require('http')
+var urlp = require("url");
+var qs = require('querystring');
+
+var data = {}
+
+var server = http.createServer(function (request, response) {
+	response.writeHead(200, {'Content-Type': 'text/plain'});
+	var url = urlp.parse(request.url);
+	var query = qs.parse(url.query);
+	if (url.pathname == '/get') {
+		response.end('value=' + data[query['key']]);
+	} else if (url.pathname == '/set') {
+		data[query['key']] = query['value'];
+		response.end('ok');
+	}
+});
+
+server.listen(8000);
+```
+
 ```bash
-# 运行
-python kpw3.py
 # 写测试
 curl 'localhost:8000/set?key=abc&value=444'
 # 读测试
