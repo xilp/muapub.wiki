@@ -81,7 +81,7 @@ make_server('', 8000, serve).serve_forever()
 ```
 
 ```js
-# run: node kpw3.js
+// run: node kpw3.js
 var http = require('http')
 var urlp = require("url");
 var qs = require('querystring');
