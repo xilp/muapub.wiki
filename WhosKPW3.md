@@ -53,7 +53,7 @@ value=<value>
 6. 不限框架、第三方库、开发语言，但允许重启的测试里，第三方模块需要同时重启
 7. 期限：由LiuCong裁定
 
-# 样例(python不允许重启版)
+# 样例(python, node.js)
 ```python
 # run: python kpw3.py
 
