@@ -1,12 +1,12 @@
 # 当前排行
 1. 不允许服务重启的TPS排行
-      * 刘聪 650 Python
-      * 刘聪 0 Node.js
-      * 邵真语 8500 Go
-      * 高鹏 10200 Go
-      * 阿健 468 Node.js
-      * 大坤哥 6200 Go
-      * 曹司机 0 PHP
+      * 高鹏 15003 Go
+      * 大坤哥 14976 Go
+      * 邵真语 14768 Go
+      * 曹司机 7356 C+LibMicro
+      * 刘聪 6638 Node.js
+      * 阿健 - Node.js
+      * 刘聪 2322 Python
 
 2. 允许服务重启的TPS排行
       * 邵真语 4000 Go+Redis
