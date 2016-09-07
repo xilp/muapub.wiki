@@ -7,6 +7,7 @@
       * 刘聪 6638 Node.js
       * 阿健 - Node.js
       * 刘聪 2322 Python
+      * 刘聪 1299 Python+Gevent
 
 2. 允许服务重启的TPS排行
       * 高鹏 15003 Go
