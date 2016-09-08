@@ -5,7 +5,7 @@
       * 邵真语 14768 Go
       * 曹司机 7356 C+LibMicro
       * 刘聪 6638 Node.js
-      * 阿健 - Node.js
+      * 阿健 2400 Node.js
       * 刘聪 2322 Python
       * 刘聪 1299 Python+Gevent
 
