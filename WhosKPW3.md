@@ -3,7 +3,7 @@
       * 高鹏 15003 Go
       * 大坤哥 14976 Go
       * 邵真语 14768 Go
-      * 曹司机 14000 C+Libevent (接口规格不符)
+      * 曹司机 14000 C+Libevent (可能有BUG)
       * 曹司机 7356 C+LibMicroHttpd
       * 刘聪 6638 Node.js
       * 阿健 2400 Node.js
