@@ -5,9 +5,9 @@
       * 曹司机 13944 C+Libevent (可能有BUG)
       * 曹司机 13764 C+LibMicroHttpd (可能有BUG)
       * 邵真语 13310 Go
-      * 刘聪 6638 Node.js
+      * 刘聪 6439 Node.js
       * 阿健 2400 Node.js
-      * 刘聪 2322 Python
+      * 刘聪 2098 Python
       * 刘聪 1299 Python+Gevent
 
 2. 支持服务重启的TPS排行
